@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мемный сайт</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        .header {
+            background: #ff6600;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+        .nav {
+            background: #333;
+            padding: 10px;
+            margin: 20px 0;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 5px 10px;
+        }
+        .nav a:hover {
+            background: #ff6600;
+            border-radius: 5px;
+        }
+        .section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        .meme-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .meme-card {
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 10px;
+            width: 300px;
+            text-align: center;
+        }
+        .meme-card img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #ff6600;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background: #333;
+            color: white;
+            border-radius: 10px;
+        }
+        .random-meme-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .random-meme-container img {
+            max-width: 100%;
+            max-height: 400px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .random-btn {
+            background: #ff6600;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .random-btn:hover {
+            transform: scale(1.05);
+            background: #ff5500;
+        }
+        .random-btn:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>😂 МЕМНЫЙ САЙТ 😂</h1>
+    <p>Самые смешные мемы в интернете!</p>
+</div>
+
+<div class="nav">
+    <a href="#glavnaya">🏠 Главная</a>
+    <a href="#treni">🔥 Тренды</a>
+    <a href="#zhivotnye">🐱 Животные</a>
+    <a href="#it">💻 Программисты</a>
+    <a href="#random">🎲 Случайный мем</a>
+</div>
+
+<div id="glavnaya" class="section">
+    <h2>🏠 Главная лента</h2>
+    <div class="meme-grid">
+        <div class="meme-card">
+            <img src="/img1.jpeg" alt="Мем про кота">
+            <p><strong>Женщина кричит на кота</strong></p>
+            <p>❤️ 3421 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="/img2.jpg" alt="Джек Воробей">
+            <p><strong>Джек Воробей грустит</strong></p>
+            <p>❤️ 1243 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="/img3.jpg" alt="Это фиаско">
+            <p><strong>Это фиаско, братан</strong></p>
+            <p>❤️ 987 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="/img4.jpg" alt="Грустный Киану">
+            <p><strong>Грустный Киану Ривз</strong></p>
+            <p>❤️ 1566 лайков</p>
+        </div>
+    </div>
+</div>
+
+<div id="treni" class="section">
+    <h2>🔥 Трендовые мемы</h2>
+    <div class="meme-grid">
+        <div class="meme-card">
+            <img src="/img5.jpg" alt="Скелет">
+            <p><strong>Скелет: ожидание/реальность</strong></p>
+            <p>❤️ 5432 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="/img6.jpg" alt="Покатушки">
+            <p><strong>Покатушки на кресле</strong></p>
+            <p>❤️ 3245 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="/img7.jpg" alt="Дрейк">
+            <p><strong>Дрейк доволен/не доволен</strong></p>
+            <p>❤️ 875 лайков</p>
+        </div>
+    </div>
+</div>
+
+<div id="zhivotnye" class="section">
+    <h2>🐱 Животные</h2>
+    <div class="meme-grid">
+        <div class="meme-card">
+            <img src="/img8.jpeg" alt="Злой хомяк">
+            <p><strong>Злой хомяк</strong></p>
+            <p>❤️ 876 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="/img9.jpg" alt="Кот">
+            <p><strong>Кот на подоконнике</strong></p>
+            <p>❤️ 1432 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="/img10.jpg" alt="Пёс">
+            <p><strong>Пёс-инвестор</strong></p>
+            <p>❤️ 755 лайков</p>
+        </div>
+    </div>
+</div>
+
+<div id="it" class="section">
+    <h2>💻 Мемы для программистов</h2>
+    <div class="meme-grid">
+        <div class="meme-card">
+            <img src="/img11.jpg" alt="Это работает">
+            <p><strong>Это работает на моей машине</strong></p>
+            <p>❤️ 2341 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="/img12.jpeg" alt="Объясняю баг">
+            <p><strong>Я объясняю баг заказчику</strong></p>
+            <p>❤️ 1678 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="/img13.jpg" alt="JS">
+            <p><strong>JavaScript: час работы</strong></p>
+            <p>❤️ 2987 лайков</p>
+        </div>
+    </div>
+</div>
+
+<div id="random" class="section">
+    <h2>🎲 Случайный мем</h2>
+    <p>Нажми на кнопку, чтобы увидеть случайный мем:</p>
+    <button class="random-btn" onclick="showRandomMeme()">
+        🎲 Показать случайный мем
+    </button>
+    <div class="random-meme-container" id="randomMemeContainer">
+        <img id="randomMemeImage" src="/img1.jpeg" alt="Случайный мем">
+        <p id="randomMemeText"><em>Вот ваш случайный мем на сегодня!</em></p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2024 Мемный сайт | Все мемы взяты из открытых источников | Смейтесь от души! 😂</p>
+</footer>
+
+<script>
+    const memes = [
+        { url: "/img1.jpeg", title: "Женщина кричит на кота", likes: "3421" },
+        { url: "/img2.jpg", title: "Джек Воробей грустит", likes: "1243" },
+        { url: "/img3.jpg", title: "Это фиаско, братан", likes: "987" },
+        { url: "/img4.jpg", title: "Грустный Киану Ривз", likes: "1566" },
+        { url: "/img5.jpg", title: "Скелет: ожидание/реальность", likes: "5432" },
+        { url: "/img6.jpg", title: "Покатушки на кресле", likes: "3245" },
+        { url: "/img7.jpg", title: "Дрейк доволен/не доволен", likes: "875" },
+        { url: "/img8.jpeg", title: "Злой хомяк", likes: "876" },
+        { url: "/img9.jpg", title: "Кот на подоконнике", likes: "1432" },
+        { url: "/img10.jpg", title: "Пёс-инвестор", likes: "755" },
+        { url: "/img11.jpg", title: "Это работает на моей машине", likes: "2341" },
+        { url: "/img12.jpeg", title: "Я объясняю баг заказчику", likes: "1678" },
+        { url: "/img13.jpg", title: "JavaScript: час работы", likes: "2987" }
+    ];
+
+    function showRandomMeme() {
+        const randomIndex = Math.floor(Math.random() * memes.length);
+        const randomMeme = memes[randomIndex];
+        
+        const memeImage = document.getElementById('randomMemeImage');
+        memeImage.src = randomMeme.url;
+        memeImage.alt = randomMeme.title;
+        
+        const memeText = document.getElementById('randomMemeText');
+        memeText.innerHTML = `<strong>${randomMeme.title}</strong><br>❤️ ${randomMeme.likes} лайков`;
+        
+        memeImage.style.opacity = '0';
+        setTimeout(() => {
+            memeImage.style.transition = 'opacity 0.3s';
+            memeImage.style.opacity = '1';
+        }, 50);
+    }
+</script>
+
+</body>
+</html>
